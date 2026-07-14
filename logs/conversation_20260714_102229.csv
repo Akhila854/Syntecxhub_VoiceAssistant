@@ -1,0 +1,3 @@
+timestamp,input_mode,user_input,assistant_response,action
+10:22:48,text,hi,Good morning! I'm your voice assistant. How can I help you?,greeting
+10:23:13,text,exit,Goodbye! Have a great day.,exit
